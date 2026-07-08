@@ -154,7 +154,3 @@ npm run build
 ```
 
 The optimized build will be in the `dist/` directory.
-
-## License
-
-MIT
